@@ -2,7 +2,7 @@
 
 Jogo da cobrinha feito com **HTML5 Canvas, CSS3 e JavaScript puro**, sem bibliotecas.
 
-**Jogar:** [adicione aqui o link do GitHub Pages]
+**Jogar:** [ https://arthur-lms.github.io/cobrinha-/]
 
 ## Recursos
 
